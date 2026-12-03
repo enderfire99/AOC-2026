@@ -61,4 +61,4 @@ for i in range(len(CaminoLejano)):
 print(Distancia)
 
 # Se puede hacer una version que sea solo con la cantidad de letras, alternativa pendiente
-  
+# Puramente algoritmicamente empezando con R 
